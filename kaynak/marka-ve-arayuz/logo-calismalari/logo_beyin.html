@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HIPPI Beyin Logosu</title>
+<style>
+:root{--bg:#0b0d12;--card:#141823;--fg:#e9ecf3;--mut:#8b93a7}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px system-ui,sans-serif;padding:24px}
+h1{font-weight:600;margin:0 0 4px}p.s{color:var(--mut);margin:0 0 24px;max-width:760px;line-height:1.5}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.c{background:var(--card);border-radius:20px;padding:24px;text-align:center}
+.c>svg{width:220px;height:220px}.n{font-size:21px;font-weight:700;margin-top:10px}
+.d{color:var(--mut);font-size:14px;margin-top:6px;line-height:1.45}
+.sm{display:flex;gap:14px;justify-content:center;align-items:center;margin-top:14px}
+.sm svg{width:56px;height:56px}.sm svg.t{width:24px;height:24px}.lt{background:#eef0f5;border-radius:12px;padding:8px;display:inline-flex}
+</style></head><body>
+<h1>HIPPI beyin logosu (düzeltildi)</h1>
+<p class="s">Düzeltmeler: kalp kaldırıldı. Beyin tam simetrik çizildi; sağ yarısı, sol yarısının aynadaki görüntüsü. H tam ortada ve A'daki gibi: iki bacak konuşma balonu, köprüsü nabız çizgisi.</p>
+<svg width="0" height="0" style="position:absolute"><defs>
+<!-- sol yarım küre (x=90 merkez), sağ yarısı aynalanır -->
+<path id="yari" d="M90 30C82 22 66 22 60 30C48 26 36 34 36 46C26 48 20 60 24 70C16 78 16 92 24 100C20 110 26 122 38 124C42 134 54 140 66 136C72 142 82 142 90 138Z"/>
+<g id="beyin"><use href="#yari"/><use href="#yari" transform="translate(180 0) scale(-1 1)"/></g>
+<g id="kivrim" fill="none" stroke-linecap="round">
+<path d="M90 36V48M90 118V132"/>
+<path d="M58 44c8 2 12 8 10 16M34 66c10-2 16 4 16 12M32 98c10 0 14 6 12 14M62 120c4-6 10-8 16-6"/>
+<path d="M122 44c-8 2-12 8-10 16M146 66c-10-2-16 4-16 12M148 98c-10 0-14 6-12 14M118 120c-4-6-10-8-16-6"/>
+</g>
+<!-- A'daki diyalog H, beynin tam ortasında (merkez 90,82) -->
+<g id="H">
+<path d="M60 58q0-6 6-6h9q6 0 6 6v44q0 6-6 6h-4l-9 9v-9q-2 0-2-6z" fill="#fff"/>
+<path d="M120 58q0-6-6-6h-9q-6 0-6 6v44q0 6 6 6h4l9 9v-9q2 0 2-6z" fill="#fff"/>
+<path d="M81 80h3l3-7 4 14 4-14 3 7h3" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</defs></svg>
+<div class="g">
+
+<div class="c"><svg viewBox="0 0 180 180" id="L1"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d5cff"/><stop offset="1" stop-color="#14d6c4"/></linearGradient></defs>
+<rect x="4" y="4" width="172" height="172" rx="46" fill="#0f1220"/>
+<use href="#beyin" fill="url(#g1)"/>
+<use href="#kivrim" stroke="#0f1220" stroke-width="3" opacity=".35"/>
+<use href="#H"/></svg>
+<div class="n">1 · Dolu Beyin</div><div class="d">Simetrik, renkli ve dolu bir beyin. Kıvrımlar hafif, H ortada ve net.</div>
+<div class="sm"><svg viewBox="0 0 180 180"><use href="#L1"/></svg><svg class="t" viewBox="0 0 180 180"><use href="#L1"/></svg><span class="lt"><svg viewBox="0 0 180 180" style="width:44px;height:44px"><use href="#L1"/></svg></span></div></div>
+
+<div class="c"><svg viewBox="0 0 180 180" id="L2"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b7bff"/><stop offset="1" stop-color="#2ee6d0"/></linearGradient></defs>
+<rect x="4" y="4" width="172" height="172" rx="46" fill="#0f1220"/>
+<use href="#beyin" fill="none" stroke="url(#g2)" stroke-width="5" stroke-linejoin="round"/>
+<use href="#kivrim" stroke="url(#g2)" stroke-width="2.5" opacity=".45"/>
+<use href="#H"/></svg>
+<div class="n">2 · Çizgi Beyin</div><div class="d">Işıklı çizgilerle çizilmiş simetrik bir beyin, içinde beyaz H. Daha hafif ve teknolojik bir görünüm.</div>
+<div class="sm"><svg viewBox="0 0 180 180"><use href="#L2"/></svg><svg class="t" viewBox="0 0 180 180"><use href="#L2"/></svg><span class="lt"><svg viewBox="0 0 180 180" style="width:44px;height:44px"><use href="#L2"/></svg></span></div></div>
+
+<div class="c"><svg viewBox="0 0 180 180" id="L3"><defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d5cff"/><stop offset="1" stop-color="#14d6c4"/></linearGradient></defs>
+<rect x="4" y="4" width="172" height="172" rx="46" fill="url(#g3)"/>
+<use href="#beyin" fill="#fff" opacity=".14"/>
+<use href="#beyin" fill="none" stroke="#fff" stroke-width="4.5" stroke-linejoin="round"/>
+<use href="#H"/></svg>
+<div class="n">3 · Renkli Zemin</div><div class="d">A'nın renkli zemini üzerinde beyaz hatlı bir beyin. Uygulama simgesi için en uygunu.</div>
+<div class="sm"><svg viewBox="0 0 180 180"><use href="#L3"/></svg><svg class="t" viewBox="0 0 180 180"><use href="#L3"/></svg><span class="lt"><svg viewBox="0 0 180 180" style="width:44px;height:44px"><use href="#L3"/></svg></span></div></div>
+
+</div></body></html>

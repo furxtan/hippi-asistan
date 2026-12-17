@@ -1,0 +1,16 @@
+  /* HIPPI2 */
+  :root{{--background-base:#262624;--background:#262624;--midground:#d97757;--foreground:#f5f4ee;--hairline:#3d3d3a;--hairline-strong:#4a4945}}
+  body{{background:#262624!important;color:#f5f4ee!important;font-family:Inter,system-ui,sans-serif!important}}
+  body::before,body::after{{display:none!important}}
+  .hippi-logo{{width:64px;height:64px;filter:drop-shadow(0 6px 16px rgba(0,0,0,.25))}}
+  .brand{{font-family:Lora,Georgia,serif!important;font-size:30px!important;letter-spacing:-.01em!important;color:#f5f4ee!important;text-transform:none!important}}
+  .brand .dot,.sep{{display:none!important}}
+  .card{{background:#30302e!important;border:1px solid #3d3d3a!important;border-radius:20px!important;box-shadow:0 8px 30px rgba(0,0,0,.25)!important}}
+  .card::before,.card::after{{display:none!important}}
+  h1{{font-family:Lora,Georgia,serif!important;font-weight:500!important;text-transform:none!important;letter-spacing:0!important;font-size:26px!important}}
+  .form-title,.field-label,footer{{text-transform:none!important;letter-spacing:0!important;color:#a6a39b!important;font-family:Inter,system-ui,sans-serif!important}}
+  .subtitle{{color:#a6a39b!important}}
+  input{{background:#262624!important;border:1px solid #46453f!important;color:#f5f4ee!important;border-radius:12px!important;padding:12px 14px!important}}
+  input:focus{{outline:none!important;border-color:#d97757!important;box-shadow:0 0 0 3px rgba(217,119,87,.2)!important}}
+  button[type=submit]{{background:#d97757!important;color:#fff!important;border-radius:12px!important;text-transform:none!important;letter-spacing:0!important;font-weight:600!important;transition:background .15s}}
+  button[type=submit]:hover{{background:#c96442!important}}

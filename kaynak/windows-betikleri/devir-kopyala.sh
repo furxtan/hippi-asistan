@@ -1,0 +1,1 @@
+K="/mnt/h/22.11.26 hippi aşamaları"; for f in HIPPI_DEVIR_ANA.md HIPPI_DOSYA_HARITASI.md; do cp "$K/$f" ~/hippi-depo/ortak/; cp "$K/$f" ~/.hermes/; done; cp "$K/HIPPI_DEVIR_ANA.md" /mnt/c/Users/<KULLANICI>/Desktop/; echo ok
